@@ -1,0 +1,15 @@
+{
+  "name": "premium-fitness-ui",
+  "version": "1.0.0",
+  "description": "A professional premium fitness app UI with live dashboard interactions and theme options.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vite": "latest"
+  }
+}

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulsePro Fitness — Premium UI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body data-theme="aurora" data-background="mesh">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <main class="app-shell">
+      <aside class="sidebar glass-panel">
+        <div class="brand">
+          <div class="brand-mark">P</div>
+          <div>
+            <strong>PulsePro</strong>
+            <span>Elite Fitness OS</span>
+          </div>
+        </div>
+
+        <nav class="nav-list" aria-label="Main navigation">
+          <a class="active" href="#dashboard">Dashboard</a>
+          <a href="#programs">Programs</a>
+          <a href="#coach">AI Coach</a>
+          <a href="#nutrition">Nutrition</a>
+          <a href="#community">Community</a>
+          <a href="#settings">Settings</a>
+        </nav>
+
+        <section class="sidebar-card">
+          <p>Premium streak</p>
+          <strong><span id="streakDays">28</span> days</strong>
+          <div class="mini-progress"><span></span></div>
+        </section>
+      </aside>
+
+      <section class="content">
+        <header class="topbar glass-panel">
+          <div>
+            <p class="eyebrow">Live wellness command center</p>
+            <h1>Build your strongest week.</h1>
+          </div>
+          <div class="top-actions">
+            <button class="pill-button ghost" id="pauseLive">Pause live</button>
+            <button class="pill-button" id="openPlan">Create plan</button>
+          </div>
+        </header>
+
+        <section class="hero glass-panel" id="dashboard">
+          <div class="hero-copy">
+            <span class="status-dot"><i></i> Real-time biometric sync</span>
+            <h2>Premium training dashboard with adaptive coaching, recovery intelligence, and goal tracking.</h2>
+            <p>Switch color themes, change premium backgrounds, toggle features, and watch the live data update in real time.</p>
+            <div class="hero-actions">
+              <button class="pill-button" id="startWorkout">Start workout</button>
+              <button class="pill-button ghost" id="logMeal">Log meal</button>
+            </div>
+          </div>
+          <div class="device-card">
+            <div class="phone-notch"></div>
+            <div class="rings">
+              <div class="ring calories"><span id="caloriesRing">84%</span></div>
+              <div class="ring workouts"><span id="workoutsRing">61%</span></div>
+              <div class="ring recovery"><span id="recoveryRing">92%</span></div>
+            </div>
+            <div class="device-summary">
+              <span>Today score</span>
+              <strong id="todayScore">91</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="controls glass-panel" aria-label="Design controls">
+          <div>
+            <p class="eyebrow">Theme options</p>
+            <h3>Premium color palettes</h3>
+            <div class="option-grid" id="themeOptions">
+              <button data-theme-option="aurora" class="theme-chip active"><span></span>Aurora</button>
+              <button data-theme-option="ember" class="theme-chip"><span></span>Ember</button>
+              <button data-theme-option="ocean" class="theme-chip"><span></span>Ocean</button>
+              <button data-theme-option="violet" class="theme-chip"><span></span>Violet</button>
+            </div>
+          </div>
+          <div>
+            <p class="eyebrow">Background styles</p>
+            <h3>App ambience</h3>
+            <div class="option-grid" id="backgroundOptions">
+              <button data-background-option="mesh" class="bg-chip active">Mesh glow</button>
+              <button data-background-option="midnight" class="bg-chip">Midnight</button>
+              <button data-background-option="studio" class="bg-chip">Studio</button>
+              <button data-background-option="light" class="bg-chip">Light pro</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="metrics-grid" aria-label="Live metrics">
+          <article class="metric-card glass-panel">
+            <span>Heart rate</span>
+            <strong><span id="heartRate">74</span> bpm</strong>
+            <small id="heartRateTrend">+3 from warmup</small>
+          </article>
+          <article class="metric-card glass-panel">
+            <span>Calories</span>
+            <strong><span id="calories">642</span> kcal</strong>
+            <small>Active burn today</small>
+          </article>
+          <article class="metric-card glass-panel">
+            <span>Recovery</span>
+            <strong><span id="recovery">88</span>%</strong>
+            <small>Sleep + HRV blend</small>
+          </article>
+          <article class="metric-card glass-panel">
+            <span>Hydration</span>
+            <strong><span id="hydration">2.4</span>L</strong>
+            <small>Goal 3.0L</small>
+          </article>
+        </section>
+
+        <section class="workspace">
+          <article class="chart-card glass-panel">
+            <div class="section-title">
+              <div>
+                <p class="eyebrow">Activity analytics</p>
+                <h3>Weekly performance</h3>
+              </div>
+              <select id="chartMode" aria-label="Chart mode">
+                <option value="strength">Strength</option>
+                <option value="cardio">Cardio</option>
+                <option value="mobility">Mobility</option>
+              </select>
+            </div>
+            <div class="bar-chart" id="barChart"></div>
+          </article>
+
+          <article class="feature-panel glass-panel" id="programs">
+            <div class="section-title">
+              <div>
+                <p class="eyebrow">Working features</p>
+                <h3>Enable premium modules</h3>
+              </div>
+            </div>
+            <div class="feature-list" id="featureList">
+              <button data-feature="Adaptive AI Coach" class="feature-toggle active">Adaptive AI Coach<span>On</span></button>
+              <button data-feature="Meal Intelligence" class="feature-toggle active">Meal Intelligence<span>On</span></button>
+              <button data-feature="Recovery Scanner" class="feature-toggle active">Recovery Scanner<span>On</span></button>
+              <button data-feature="Community Challenges" class="feature-toggle">Community Challenges<span>Off</span></button>
+            </div>
+            <div class="coach-note" id="coachNote">AI Coach is analyzing your recovery and recommending an upper-body strength block.</div>
+          </article>
+        </section>
+
+        <section class="plan-grid">
+          <article class="glass-panel schedule-card" id="coach">
+            <p class="eyebrow">Next session</p>
+            <h3 id="sessionTitle">Upper Strength Sculpt</h3>
+            <ul id="exerciseList">
+              <li><span>01</span> Incline dumbbell press · 4x10</li>
+              <li><span>02</span> Cable row · 4x12</li>
+              <li><span>03</span> Core finisher · 8 min</li>
+            </ul>
+          </article>
+          <article class="glass-panel nutrition-card" id="nutrition">
+            <p class="eyebrow">Nutrition target</p>
+            <h3><span id="proteinTarget">132</span>g protein remaining</h3>
+            <div class="macro-row"><span>Protein</span><b>68%</b></div>
+            <div class="macro-row"><span>Carbs</span><b>54%</b></div>
+            <div class="macro-row"><span>Fats</span><b>72%</b></div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <dialog class="plan-modal" id="planModal">
+      <form method="dialog" class="glass-panel modal-card">
+        <button class="modal-close" value="cancel" aria-label="Close plan modal">×</button>
+        <p class="eyebrow">Plan generator</p>
+        <h2>Create a premium plan</h2>
+        <label>Goal
+          <select id="goalSelect">
+            <option>Lean muscle</option>
+            <option>Fat loss</option>
+            <option>Marathon prep</option>
+            <option>Mobility reset</option>
+          </select>
+        </label>
+        <label>Training days
+          <input id="trainingDays" type="range" min="3" max="7" value="5" />
+          <span><b id="trainingDaysValue">5</b> days / week</span>
+        </label>
+        <button class="pill-button" id="generatePlan" value="default">Generate plan</button>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
